@@ -76,10 +76,10 @@ function AustraliaOutline() {
       <path
         d="M45 50 C50 35, 75 20, 100 18 C120 16, 145 22, 160 35 C172 46, 178 62, 175 80 C172 95, 162 108, 148 118 C135 127, 118 132, 100 130 C82 128, 65 120, 52 108 C40 96, 35 78, 38 65 C40 55, 42 52, 45 50Z"
         fill="var(--ifm-color-primary)"
-        opacity="0.08"
+        fillOpacity="0.08"
         stroke="var(--ifm-color-primary)"
         strokeWidth="1"
-        opacity="0.2"
+        strokeOpacity="0.2"
       />
       {/* City dots with labels */}
       {/* Sydney */}

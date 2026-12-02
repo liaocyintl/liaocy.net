@@ -14,7 +14,7 @@ function PaddleAnimation() {
       <circle cx="200" cy="110" r="40" stroke="currentColor" strokeWidth="0.5" opacity="0.04" />
 
       {/* Paddle body */}
-      <ellipse cx="170" cy="115" rx="55" ry="65" fill="var(--ifm-color-primary)" opacity="0.15" stroke="var(--ifm-color-primary)" strokeWidth="2" opacity="0.4" />
+      <ellipse cx="170" cy="115" rx="55" ry="65" fill="var(--ifm-color-primary)" fillOpacity="0.15" stroke="var(--ifm-color-primary)" strokeWidth="2" strokeOpacity="0.4" />
       {/* Paddle rubber (red side) */}
       <ellipse cx="170" cy="115" rx="48" ry="58" fill="#e53935" opacity="0.2" />
       {/* Paddle handle */}
@@ -55,7 +55,7 @@ function PaddleAnimation() {
 function PaddleIcon() {
   return (
     <svg className={styles.cardIcon} viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="85" cy="75" rx="45" ry="55" fill="var(--ifm-color-primary)" opacity="0.08" stroke="var(--ifm-color-primary)" strokeWidth="1.5" opacity="0.2" />
+      <ellipse cx="85" cy="75" rx="45" ry="55" fill="var(--ifm-color-primary)" fillOpacity="0.08" stroke="var(--ifm-color-primary)" strokeWidth="1.5" strokeOpacity="0.2" />
       <ellipse cx="85" cy="75" rx="38" ry="48" fill="#e53935" opacity="0.12" />
       <rect x="120" y="108" width="42" height="14" rx="3" fill="currentColor" opacity="0.12" transform="rotate(-25 120 108)" />
       <circle cx="155" cy="55" r="10" fill="var(--ifm-color-primary)">
